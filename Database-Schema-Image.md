@@ -1,0 +1,1 @@
+![image](https://github.com/jhalton/Jeanette-sAirBnB/assets/114708167/d43f57d7-455f-4d74-8e24-a59e0595b3a3)
