@@ -1,11 +1,11 @@
-# Home
+## Home
 /
 
 
-# Log In
+## Log In
 /api/session/login
 
 
-# Sign Up
+## Sign Up
 /api/users
 
