@@ -9,3 +9,5 @@
 * [Front End Routes](https://github.com/jhalton/Jeanette-sAirBnB/wiki/Front-End-Routes)
 
 * [Redux State Pseudocode](https://github.com/jhalton/Jeanette-sAirBnB/wiki/Redux-State-Pseudocode)
+
+* [Screenshots](https://github.com/jhalton/Jeanette-sAirBnB/wiki/Screenshots)
