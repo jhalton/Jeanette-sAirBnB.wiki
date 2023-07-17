@@ -2,61 +2,115 @@
 state = {
 
 ## Session
+
   session: {
-   id: {},
-email: {},
-username: {},
-firstName: {},
-lastName: {},
+
+   id: 
+
+email: 
+
+username: 
+
+firstName:
+
+lastName: 
+
   },
 
 ## Spots
+
  allSpots: {
+
     1: {
-     id: {},
-ownerId: {},
-address: {},
-city: {},
-state: {},
-country: {},
-lat: {},
-lng: {},
-name: {},
-description: {},
-price: {},
-createdAt: {},
-updatedAt: {},
-avgRating: {},
-previewImage: {},
+
+     id: 
+
+ownerId: 
+
+address: 
+
+city: 
+
+state: 
+
+country: 
+
+lat: 
+
+lng: 
+
+name: 
+
+description: 
+
+price: 
+
+createdAt: 
+
+updatedAt: 
+
+avgRating: 
+
+previewImage: 
+
     },
+
     2: {
+
       etc...
     },
+
   },
 
 ## singleSpot: {
+
 1: {
-id: {},
-name: {},
-address: {},
-city: {},
-state: {},
-country: {},
-lat: {},
-lng: {},
-description: {},
-price: {},
-ownerId: {},
-createdAt: {},
-updatedAt: {},
-avgRating: {},
-numReviews: {},
+
+id: 
+
+name: 
+
+address: 
+
+city: 
+
+state: 
+
+country: 
+
+lat: 
+
+lng: 
+
+description: 
+
+price: 
+
+ownerId:
+
+createdAt: 
+
+updatedAt: 
+
+avgRating:
+
+numReviews:
+
 SpotImages: {
-1 : {},
+
+1 : 
+
 }
+
 Owner: {
-id: {},
-firstName: {},
-lastName: {},
+
+id: 
+
+firstName: 
+
+lastName: 
+
 }
+
 }
+
