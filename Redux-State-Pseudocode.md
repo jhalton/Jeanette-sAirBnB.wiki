@@ -114,3 +114,86 @@ lastName:
 
 }
 
+
+## User Spots
+
+userSpots: {
+
+    1: {
+
+     id: 
+
+ownerId: 
+
+address: 
+
+city: 
+
+state: 
+
+country: 
+
+lat: 
+
+lng: 
+
+name: 
+
+description: 
+
+price: 
+
+createdAt: 
+
+updatedAt: 
+
+avgRating: 
+
+previewImage: 
+
+    },
+
+    2: {
+
+      etc...
+    },
+
+  },
+
+
+
+## Reviews
+reviews: 
+0 {
+
+id:
+
+userId:
+
+spotId:
+
+review:
+
+stars:
+
+createdAt:
+
+updatedAt:
+},
+
+
+## Images
+
+Images: {
+
+spotId: {
+
+id:
+
+url:
+
+preview:
+
+}
+
+}
