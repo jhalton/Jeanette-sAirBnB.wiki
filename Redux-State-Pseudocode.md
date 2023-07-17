@@ -3,11 +3,11 @@ state = {
 
 ## Session
   session: {
-   id(pin):5
-email(pin):"demo@demo.io"
-username(pin):"Demo"
-firstName(pin):"Demo"
-lastName(pin):"User"
+   id(pin):5,
+email(pin):"demo@demo.io",
+username(pin):"Demo",
+firstName(pin):"Demo",
+lastName(pin):"User",
   },
 
 ## Spots
