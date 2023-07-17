@@ -9,3 +9,15 @@
 ## Sign Up
 /api/users
 
+
+##Spot Detail
+/spots/:spotId
+
+
+##Update Spot
+/spots/:spotId/update
+
+
+##Create a Spot
+/spots
+
