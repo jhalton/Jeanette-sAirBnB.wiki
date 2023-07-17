@@ -10,14 +10,14 @@
 /api/users
 
 
-##Spot Detail
+## Spot Detail
 /spots/:spotId
 
 
-##Update Spot
+## Update Spot
 /spots/:spotId/update
 
 
-##Create a Spot
+## Create a Spot
 /spots
 
